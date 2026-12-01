@@ -3,7 +3,7 @@
     "id": "535797493",
     "name": "White Guys and Addison",
     "season": 2026,
-    "currentWeek": 12,
+    "currentWeek": 13,
     "regularSeasonWeeks": 13,
     "teamCount": 12
   },
@@ -34,17 +34,17 @@
       "team": "Stop Higgin in My Booty",
       "manager": "Guy Hargon",
       "abbrev": "BOOT",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1269.8,
-      "pointsAgainst": 1219.72,
+      "pointsFor": 1388.54,
+      "pointsAgainst": 1333.32,
       "roster": [
         {
           "id": 4374302,
           "name": "Amon-Ra St. Brown",
           "pos": "WR",
-          "value": 8121
+          "value": 8317
         },
         {
           "id": 4431452,
@@ -56,55 +56,55 @@
           "id": 4379399,
           "name": "James Cook III",
           "pos": "RB",
-          "value": 7892
+          "value": 7972
         },
         {
           "id": 4882093,
           "name": "Bhayshul Tuten",
           "pos": "RB",
-          "value": 3923
+          "value": 3584
         },
         {
           "id": 4431459,
           "name": "Tyler Warren",
           "pos": "TE",
-          "value": 1195
+          "value": 1348
         },
         {
           "id": 4427366,
           "name": "Breece Hall",
           "pos": "RB",
-          "value": 3306
+          "value": 3008
         },
         {
           "id": 4426502,
           "name": "Drake London",
           "pos": "WR",
-          "value": 4569
+          "value": 4760
         },
         {
           "id": 4360248,
           "name": "Kyle Pitts Sr.",
           "pos": "TE",
-          "value": 569
+          "value": 561
         },
         {
           "id": 4702555,
           "name": "Jonah Coleman",
           "pos": "RB",
-          "value": 5109
+          "value": 5079
         },
         {
           "id": 4710855,
           "name": "Konata Mumpfield",
           "pos": "WR",
-          "value": 354
+          "value": 366
         },
         {
           "id": 14880,
           "name": "Kirk Cousins",
           "pos": "QB",
-          "value": 887
+          "value": 692
         },
         {
           "id": 3122840,
@@ -116,19 +116,19 @@
           "id": 4362619,
           "name": "Chris Rodriguez Jr.",
           "pos": "RB",
-          "value": 939
+          "value": 974
         },
         {
           "id": 4837248,
           "name": "Fernando Mendoza",
           "pos": "QB",
-          "value": 564
+          "value": 477
         },
         {
           "id": 4569559,
           "name": "Devaughn Vele",
           "pos": "WR",
-          "value": 165
+          "value": 268
         }
       ]
     },
@@ -137,23 +137,23 @@
       "team": "Pea Brain🧠🤓",
       "manager": "william moore",
       "abbrev": "MOOR",
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0,
-      "pointsFor": 1193.02,
-      "pointsAgainst": 1285.52,
+      "pointsFor": 1315.94,
+      "pointsAgainst": 1403.14,
       "roster": [
         {
           "id": 4685702,
           "name": "Quinshon Judkins",
           "pos": "RB",
-          "value": 2310
+          "value": 1730
         },
         {
           "id": 4372016,
           "name": "Jaylen Waddle",
           "pos": "WR",
-          "value": 1252
+          "value": 1173
         },
         {
           "id": 4569587,
@@ -165,61 +165,61 @@
           "id": 4429096,
           "name": "Blake Corum",
           "pos": "RB",
-          "value": 2958
+          "value": 3196
         },
         {
           "id": 4880281,
           "name": "Jordyn Tyson",
           "pos": "WR",
-          "value": 1521
+          "value": 1333
         },
         {
           "id": 4360310,
           "name": "Trevor Lawrence",
           "pos": "QB",
-          "value": 2941
+          "value": 2797
         },
         {
           "id": 4711533,
           "name": "Ollie Gordon II",
           "pos": "RB",
-          "value": 1718
+          "value": 1819
         },
         {
           "id": 4432665,
           "name": "Brock Bowers",
           "pos": "TE",
-          "value": 5615
+          "value": 5392
         },
         {
           "id": 4701936,
           "name": "Matthew Golden",
           "pos": "WR",
-          "value": 5253
+          "value": 4864
         },
         {
           "id": 4241416,
           "name": "Chuba Hubbard",
           "pos": "RB",
-          "value": 6574
+          "value": 6446
         },
         {
           "id": 4361050,
           "name": "Isaiah Likely",
           "pos": "TE",
-          "value": 4166
+          "value": 3461
         },
         {
           "id": 4360635,
           "name": "Chig Okonkwo",
           "pos": "TE",
-          "value": 495
+          "value": 518
         },
         {
           "id": 4883647,
           "name": "Elic Ayomanor",
           "pos": "WR",
-          "value": 126
+          "value": 84
         },
         {
           "id": 4429022,
@@ -234,95 +234,95 @@
       "team": "Reggie  Boys",
       "manager": "Cole Criswell",
       "abbrev": "REG",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "pointsFor": 1333.88,
-      "pointsAgainst": 1221.68,
+      "pointsFor": 1430.74,
+      "pointsAgainst": 1293.6,
       "roster": [
         {
           "id": 4262921,
           "name": "Justin Jefferson",
           "pos": "WR",
-          "value": 6564
+          "value": 6509
         },
         {
           "id": 4567048,
           "name": "Kenneth Walker III",
           "pos": "RB",
-          "value": 8050
+          "value": 8158
         },
         {
           "id": 4429615,
           "name": "Zay Flowers",
           "pos": "WR",
-          "value": 4008
+          "value": 4141
         },
         {
           "id": 4723086,
           "name": "Colston Loveland",
           "pos": "TE",
-          "value": 2404
+          "value": 1865
         },
         {
           "id": 4426388,
           "name": "Jameson Williams",
           "pos": "WR",
-          "value": 2158
+          "value": 2380
         },
         {
           "id": 4569987,
           "name": "Jaylen Warren",
           "pos": "RB",
-          "value": 3304
+          "value": 3229
         },
         {
           "id": 4431611,
           "name": "Caleb Williams",
           "pos": "QB",
-          "value": 2569
+          "value": 2485
         },
         {
           "id": 4688813,
           "name": "Josh Downs",
           "pos": "WR",
-          "value": 1298
+          "value": 1313
         },
         {
           "id": 2976212,
           "name": "Stefon Diggs",
           "pos": "WR",
-          "value": 1816
+          "value": 1830
         },
         {
           "id": 4568490,
           "name": "RJ Harvey",
           "pos": "RB",
-          "value": 364
+          "value": 358
         },
         {
           "id": 3116365,
           "name": "Mark Andrews",
           "pos": "TE",
-          "value": 409
+          "value": 363
         },
         {
           "id": 3139477,
           "name": "Patrick Mahomes",
           "pos": "QB",
-          "value": 2736
+          "value": 2505
         },
         {
           "id": 4832955,
           "name": "Emmett Johnson",
           "pos": "RB",
-          "value": 2152
+          "value": 1962
         },
         {
           "id": 4685512,
           "name": "Jadarian Price",
           "pos": "RB",
-          "value": 974
+          "value": 894
         }
       ]
     },
@@ -331,83 +331,83 @@
       "team": "Korbyn",
       "manager": "Korbun Harrell",
       "abbrev": "KTT",
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0,
-      "pointsFor": 1176.86,
-      "pointsAgainst": 1230.54,
+      "pointsFor": 1339.5,
+      "pointsAgainst": 1338.08,
       "roster": [
         {
           "id": 3117251,
           "name": "Christian McCaffrey",
           "pos": "RB",
-          "value": 9015
+          "value": 9168
         },
         {
           "id": 4567750,
           "name": "Emeka Egbuka",
           "pos": "WR",
-          "value": 1240
+          "value": 1160
         },
         {
           "id": 4431299,
           "name": "Rome Odunze",
           "pos": "WR",
-          "value": 1662
+          "value": 1703
         },
         {
           "id": 4430027,
           "name": "Sam LaPorta",
           "pos": "TE",
-          "value": 1554
+          "value": 1612
         },
         {
           "id": 4569173,
           "name": "Rhamondre Stevenson",
           "pos": "RB",
-          "value": 1720
+          "value": 2180
         },
         {
           "id": 2577417,
           "name": "Dak Prescott",
           "pos": "QB",
-          "value": 2732
+          "value": 2869
         },
         {
           "id": 3916433,
           "name": "Jakobi Meyers",
           "pos": "WR",
-          "value": 1231
+          "value": 943
         },
         {
           "id": 4683062,
           "name": "Xavier Worthy",
           "pos": "WR",
-          "value": 147
+          "value": 133
         },
         {
           "id": 4361432,
           "name": "Romeo Doubs",
           "pos": "WR",
-          "value": 8
+          "value": null
         },
         {
           "id": 3046439,
           "name": "Hunter Henry",
           "pos": "TE",
-          "value": 139
+          "value": 159
         },
         {
           "id": 4362628,
           "name": "Ja'Marr Chase",
           "pos": "WR",
-          "value": 9161
+          "value": 8700
         },
         {
           "id": 4239996,
           "name": "Travis Etienne Jr.",
           "pos": "RB",
-          "value": 1286
+          "value": 1473
         },
         {
           "id": 3917315,
@@ -434,95 +434,95 @@
       "team": "McFugged Stally",
       "manager": "Hayden McFarlain",
       "abbrev": "MCFA",
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0,
-      "pointsFor": 1057.98,
-      "pointsAgainst": 1270.5,
+      "pointsFor": 1205.92,
+      "pointsAgainst": 1346.52,
       "roster": [
         {
           "id": 4430737,
           "name": "Kyren Williams",
           "pos": "RB",
-          "value": 3529
+          "value": 3367
         },
         {
           "id": 4432708,
           "name": "Marvin Harrison Jr.",
           "pos": "WR",
-          "value": 137
+          "value": 186
         },
         {
           "id": 3915511,
           "name": "Joe Burrow",
           "pos": "QB",
-          "value": 5162
+          "value": 5117
         },
         {
           "id": 4038815,
           "name": "Rico Dowdle",
           "pos": "RB",
-          "value": 475
+          "value": 541
         },
         {
           "id": 4697815,
           "name": "Rachaad White",
           "pos": "RB",
-          "value": 196
+          "value": 163
         },
         {
           "id": 4608686,
           "name": "Kyle Monangai",
           "pos": "RB",
-          "value": 1122
+          "value": 1248
         },
         {
           "id": 4871023,
           "name": "Carnell Tate",
           "pos": "WR",
-          "value": 2249
+          "value": 2450
         },
         {
           "id": 5083076,
           "name": "Harold Fannin Jr.",
           "pos": "TE",
-          "value": 1942
+          "value": 1781
         },
         {
           "id": 4241478,
           "name": "DeVonta Smith",
           "pos": "WR",
-          "value": 2856
+          "value": 3601
         },
         {
           "id": 3042519,
           "name": "Aaron Jones Sr.",
           "pos": "RB",
-          "value": 1068
+          "value": 1271
         },
         {
           "id": 4428718,
           "name": "Tre Tucker",
           "pos": "WR",
-          "value": 410
+          "value": 360
         },
         {
           "id": 2991662,
           "name": "Mack Hollins",
           "pos": "WR",
-          "value": 13
+          "value": 21
         },
         {
           "id": 4723820,
           "name": "Omar Cooper Jr.",
           "pos": "WR",
-          "value": 589
+          "value": 616
         },
         {
           "id": 2576925,
           "name": "Darren Waller",
           "pos": "TE",
-          "value": 244
+          "value": 269
         }
       ]
     },
@@ -532,100 +532,100 @@
       "manager": "Kade Thomas",
       "abbrev": "THOM",
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "pointsFor": 1231.4,
-      "pointsAgainst": 1108.56,
+      "pointsFor": 1348.12,
+      "pointsAgainst": 1229.32,
       "roster": [
         {
           "id": 4241389,
           "name": "CeeDee Lamb",
           "pos": "WR",
-          "value": 8671
+          "value": 8475
         },
         {
           "id": 4361579,
           "name": "Javonte Williams",
           "pos": "RB",
-          "value": 5662
+          "value": 5748
         },
         {
           "id": 16800,
           "name": "Davante Adams",
           "pos": "WR",
-          "value": 2873
+          "value": 2589
         },
         {
           "id": 4035538,
           "name": "David Montgomery",
           "pos": "RB",
-          "value": 1404
+          "value": 1299
         },
         {
           "id": 3121023,
           "name": "Dallas Goedert",
           "pos": "TE",
-          "value": 319
+          "value": 340
         },
         {
           "id": 12483,
           "name": "Matthew Stafford",
           "pos": "QB",
-          "value": 544
+          "value": 448
         },
         {
           "id": 4360569,
           "name": "Jordan Mason",
           "pos": "RB",
-          "value": 773
+          "value": 796
         },
         {
           "id": 4036133,
           "name": "T.J. Hockenson",
           "pos": "TE",
-          "value": 1225
+          "value": 1775
         },
         {
           "id": 4695883,
           "name": "Jalen Coker",
           "pos": "WR",
-          "value": 752
+          "value": 733
         },
         {
           "id": 4036378,
           "name": "Jordan Love",
           "pos": "QB",
-          "value": 1828
+          "value": 1795
         },
         {
           "id": 4361411,
           "name": "Pat Freiermuth",
           "pos": "TE",
-          "value": 276
+          "value": 200
         },
         {
           "id": 4575131,
           "name": "Jacory Croskey-Merritt",
           "pos": "RB",
-          "value": 1019
+          "value": 1001
         },
         {
           "id": 5083754,
           "name": "Ryan Flournoy",
           "pos": "WR",
-          "value": 342
+          "value": 318
         },
         {
           "id": 4239993,
           "name": "Tee Higgins",
           "pos": "WR",
-          "value": 5394
+          "value": 5176
         },
         {
           "id": 3116389,
           "name": "Samaje Perine",
           "pos": "RB",
-          "value": 427
+          "value": 448
         }
       ]
     },
@@ -635,58 +635,58 @@
       "manager": "Ryan Willis",
       "abbrev": "WIN",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "pointsFor": 1122.08,
-      "pointsAgainst": 1324.24,
+      "pointsFor": 1239.7,
+      "pointsAgainst": 1447.16,
       "roster": [
         {
           "id": 4432710,
           "name": "TreVeyon Henderson",
           "pos": "RB",
-          "value": null
+          "value": 62
         },
         {
           "id": 3046779,
           "name": "Jared Goff",
           "pos": "QB",
-          "value": 1477
+          "value": 1544
         },
         {
           "id": 3126486,
           "name": "Deebo Samuel Sr.",
           "pos": "WR",
-          "value": 967
+          "value": 923
         },
         {
           "id": 15847,
           "name": "Travis Kelce",
           "pos": "TE",
-          "value": 2359
+          "value": 2295
         },
         {
           "id": 4685472,
           "name": "Tetairoa McMillan",
           "pos": "WR",
-          "value": 3280
+          "value": 3553
         },
         {
           "id": 4242335,
           "name": "Jonathan Taylor",
           "pos": "RB",
-          "value": 4840
+          "value": 5253
         },
         {
           "id": 3916148,
           "name": "Tony Pollard",
           "pos": "RB",
-          "value": 3209
+          "value": 3472
         },
         {
           "id": 4595348,
           "name": "Malik Nabers",
           "pos": "WR",
-          "value": 5521
+          "value": 5573
         },
         {
           "id": 4431487,
@@ -704,13 +704,13 @@
           "id": 4431492,
           "name": "Roman Wilson",
           "pos": "WR",
-          "value": 7
+          "value": null
         },
         {
           "id": 4603186,
           "name": "Jack Bech",
           "pos": "WR",
-          "value": 121
+          "value": 78
         },
         {
           "id": 4699354,
@@ -726,76 +726,76 @@
       "manager": "Sutton Oathout",
       "abbrev": "SUT",
       "wins": 9,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "pointsFor": 1363.38,
-      "pointsAgainst": 1121.88,
+      "pointsFor": 1476.98,
+      "pointsAgainst": 1240.62,
       "roster": [
         {
           "id": 4430878,
           "name": "Jaxon Smith-Njigba",
           "pos": "WR",
-          "value": 10234
+          "value": 10241
         },
         {
           "id": 3043078,
           "name": "Derrick Henry",
           "pos": "RB",
-          "value": 4285
+          "value": 4252
         },
         {
           "id": 4047646,
           "name": "A.J. Brown",
           "pos": "WR",
-          "value": 961
+          "value": 897
         },
         {
           "id": 4596448,
           "name": "Bucky Irving",
           "pos": "RB",
-          "value": 6959
+          "value": 7086
         },
         {
           "id": 4426348,
           "name": "Jayden Daniels",
           "pos": "QB",
-          "value": 2026
+          "value": 1786
         },
         {
           "id": 4429205,
           "name": "Jordan Addison",
           "pos": "WR",
-          "value": 273
+          "value": 307
         },
         {
           "id": 4426385,
           "name": "Zach Charbonnet",
           "pos": "RB",
-          "value": 1675
+          "value": 1770
         },
         {
           "id": 4385690,
           "name": "Dalton Kincaid",
           "pos": "TE",
-          "value": 866
+          "value": 769
         },
         {
           "id": 5081432,
           "name": "Antonio Williams",
           "pos": "WR",
-          "value": 1048
+          "value": 832
         },
         {
           "id": 4685382,
           "name": "Omarion Hampton",
           "pos": "RB",
-          "value": 2541
+          "value": 2763
         },
         {
           "id": 4572680,
           "name": "Tucker Kraft",
           "pos": "TE",
-          "value": 1057
+          "value": 1198
         },
         {
           "id": 4426515,
@@ -807,13 +807,13 @@
           "id": 4870795,
           "name": "Makai Lemon",
           "pos": "WR",
-          "value": 621
+          "value": 603
         },
         {
           "id": 4686422,
           "name": "Xavier Hutchinson",
           "pos": "WR",
-          "value": 172
+          "value": 154
         },
         {
           "id": 3930086,
@@ -828,101 +828,101 @@
       "team": "YoungNjigba squad",
       "manager": "Blake Fant",
       "abbrev": "FANT",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0,
-      "pointsFor": 1196.68,
-      "pointsAgainst": 1250.72,
+      "pointsFor": 1317.44,
+      "pointsAgainst": 1367.44,
       "roster": [
         {
           "id": 4430807,
           "name": "Bijan Robinson",
           "pos": "RB",
-          "value": 9334
+          "value": 9388
         },
         {
           "id": 4258173,
           "name": "Nico Collins",
           "pos": "WR",
-          "value": 4950
+          "value": 5087
         },
         {
           "id": 4361370,
           "name": "Chris Olave",
           "pos": "WR",
-          "value": 5097
+          "value": 5387
         },
         {
           "id": 4259545,
           "name": "D'Andre Swift",
           "pos": "RB",
-          "value": 5176
+          "value": 5305
         },
         {
           "id": 3916387,
           "name": "Lamar Jackson",
           "pos": "QB",
-          "value": 364
+          "value": 306
         },
         {
           "id": 4432620,
           "name": "Parker Washington",
           "pos": "WR",
-          "value": 4505
+          "value": 4273
         },
         {
           "id": 4429059,
           "name": "Woody Marks",
           "pos": "RB",
-          "value": 649
+          "value": 687
         },
         {
           "id": 4360689,
           "name": "Tyler Shough",
           "pos": "QB",
-          "value": 485
+          "value": 443
         },
         {
           "id": 4430539,
           "name": "Brenton Strange",
           "pos": "TE",
-          "value": 540
+          "value": 564
         },
         {
           "id": 4869645,
           "name": "Caleb Douglas",
           "pos": "WR",
-          "value": 588
+          "value": 527
         },
         {
           "id": 4597500,
           "name": "Adonai Mitchell",
           "pos": "WR",
-          "value": 389
+          "value": 427
         },
         {
           "id": 4426338,
           "name": "Bo Nix",
           "pos": "QB",
-          "value": 732
+          "value": 825
         },
         {
           "id": 5081397,
           "name": "Dylan Sampson",
           "pos": "RB",
-          "value": 306
+          "value": 254
         },
         {
           "id": 3116164,
           "name": "Mike Gesicki",
           "pos": "TE",
-          "value": 470
+          "value": 460
         },
         {
           "id": 4879194,
           "name": "Josh Cameron",
           "pos": "WR",
-          "value": 288
+          "value": 350
         }
       ]
     },
@@ -932,100 +932,100 @@
       "manager": "Hudson Ossman",
       "abbrev": "Ass",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "pointsFor": 945.88,
-      "pointsAgainst": 1166.44,
+      "pointsFor": 1017.8,
+      "pointsAgainst": 1263.3,
       "roster": [
         {
           "id": 4047365,
           "name": "Josh Jacobs",
           "pos": "RB",
-          "value": 3181
+          "value": 3343
         },
         {
           "id": 4696981,
           "name": "Cam Skattebo",
           "pos": "RB",
-          "value": 3357
+          "value": 2715
         },
         {
           "id": 3915416,
           "name": "DJ Moore",
           "pos": "WR",
-          "value": 2606
+          "value": 2535
         },
         {
           "id": 4371733,
           "name": "Kenny Gainwell",
           "pos": "RB",
-          "value": 600
+          "value": 624
         },
         {
           "id": 4870653,
           "name": "KC Concepcion",
           "pos": "WR",
-          "value": 1469
+          "value": 1247
         },
         {
           "id": 3929645,
           "name": "Juwan Johnson",
           "pos": "TE",
-          "value": 142
+          "value": 113
         },
         {
           "id": 4612826,
           "name": "Ladd McConkey",
           "pos": "WR",
-          "value": 1730
+          "value": 1177
         },
         {
           "id": 4870808,
           "name": "Jeremiyah Love",
           "pos": "RB",
-          "value": 2419
+          "value": 2327
         },
         {
           "id": 4685247,
           "name": "Braelon Allen",
           "pos": "RB",
-          "value": 709
+          "value": 682
         },
         {
           "id": 4685261,
           "name": "Germie Bernard",
           "pos": "WR",
-          "value": 465
+          "value": 419
         },
         {
           "id": 15818,
           "name": "Keenan Allen",
           "pos": "WR",
-          "value": 492
+          "value": 362
         },
         {
           "id": 4569618,
           "name": "Garrett Wilson",
           "pos": "WR",
-          "value": 3189
+          "value": 2881
         },
         {
           "id": 4038441,
           "name": "Justice Hill",
           "pos": "RB",
-          "value": 606
+          "value": 547
         },
         {
           "id": 3117256,
           "name": "Dalton Schultz",
           "pos": "TE",
-          "value": 42
+          "value": 44
         },
         {
           "id": 4433970,
           "name": "J.J. McCarthy",
           "pos": "QB",
-          "value": 213
+          "value": 234
         }
       ]
     },
@@ -1035,88 +1035,88 @@
       "manager": "Carter Cox",
       "abbrev": "BAG",
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "pointsFor": 1328.1,
-      "pointsAgainst": 1048.76,
+      "pointsFor": 1435.64,
+      "pointsAgainst": 1211.4,
       "roster": [
         {
           "id": 4362238,
           "name": "Chase Brown",
           "pos": "RB",
-          "value": 3767
+          "value": 3058
         },
         {
           "id": 3918298,
           "name": "Josh Allen",
           "pos": "QB",
-          "value": 5847
+          "value": 5476
         },
         {
           "id": 4685278,
           "name": "Luther Burden III",
           "pos": "WR",
-          "value": 3446
+          "value": 3485
         },
         {
           "id": 4047650,
           "name": "DK Metcalf",
           "pos": "WR",
-          "value": 686
+          "value": 681
         },
         {
           "id": 4248528,
           "name": "Christian Watson",
           "pos": "WR",
-          "value": 5746
+          "value": 5510
         },
         {
           "id": 3040151,
           "name": "George Kittle",
           "pos": "TE",
-          "value": 3743
+          "value": 3891
         },
         {
           "id": 3116165,
           "name": "Chris Godwin Jr.",
           "pos": "WR",
-          "value": 109
+          "value": 98
         },
         {
           "id": 4366031,
           "name": "Tank Dell",
           "pos": "WR",
-          "value": 394
+          "value": 380
         },
         {
           "id": 4832800,
           "name": "Denzel Boston",
           "pos": "WR",
-          "value": 970
+          "value": 922
         },
         {
           "id": 4373626,
           "name": "Tyler Allgeier",
           "pos": "RB",
-          "value": 426
+          "value": 496
         },
         {
           "id": 4429795,
           "name": "Jahmyr Gibbs",
           "pos": "RB",
-          "value": 10797
+          "value": 10799
         },
         {
           "id": 4428331,
           "name": "Rashee Rice",
           "pos": "WR",
-          "value": 2005
+          "value": 2057
         },
         {
           "id": 4432577,
           "name": "C.J. Stroud",
           "pos": "QB",
-          "value": 1714
+          "value": 1906
         },
         {
           "id": 4360516,
@@ -1128,7 +1128,7 @@
           "id": 4686658,
           "name": "Mike Washington Jr.",
           "pos": "RB",
-          "value": 163
+          "value": 149
         }
       ]
     },
@@ -1138,40 +1138,40 @@
       "manager": "Addison Stallcup",
       "abbrev": "STAL",
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointsFor": 1244.78,
-      "pointsAgainst": 1215.28,
+      "pointsFor": 1320.8,
+      "pointsAgainst": 1363.22,
       "roster": [
         {
           "id": 3052587,
           "name": "Baker Mayfield",
           "pos": "QB",
-          "value": 220
+          "value": 217
         },
         {
           "id": 3054850,
           "name": "Alvin Kamara",
           "pos": "RB",
-          "value": 324
+          "value": 312
         },
         {
           "id": 4361307,
           "name": "Trey McBride",
           "pos": "TE",
-          "value": 5719
+          "value": 5632
         },
         {
           "id": 16737,
           "name": "Mike Evans",
           "pos": "WR",
-          "value": 3004
+          "value": 2893
         },
         {
           "id": 4361741,
           "name": "Brock Purdy",
           "pos": "QB",
-          "value": 3159
+          "value": 3216
         },
         {
           "id": 4570037,
@@ -1183,55 +1183,55 @@
           "id": 4241985,
           "name": "J.K. Dobbins",
           "pos": "RB",
-          "value": 27
+          "value": 23
         },
         {
           "id": 4426354,
           "name": "George Pickens",
           "pos": "WR",
-          "value": 4361
+          "value": 4377
         },
         {
           "id": 3929630,
           "name": "Saquon Barkley",
           "pos": "RB",
-          "value": 2773
+          "value": 2793
         },
         {
           "id": 4427095,
           "name": "DeMario Douglas",
           "pos": "WR",
-          "value": 142
+          "value": 97
         },
         {
           "id": 4431431,
           "name": "Corey Kiner",
           "pos": "RB",
-          "value": 73
+          "value": 65
         },
         {
           "id": 3068267,
           "name": "Austin Ekeler",
           "pos": "RB",
-          "value": 7
+          "value": 4
         },
         {
           "id": 3128429,
           "name": "Courtland Sutton",
           "pos": "WR",
-          "value": 140
+          "value": 121
         },
         {
           "id": 4373678,
           "name": "Khalil Shakir",
           "pos": "WR",
-          "value": 511
+          "value": 508
         },
         {
           "id": 4890973,
           "name": "Ashton Jeanty",
           "pos": "RB",
-          "value": 4621
+          "value": 4702
         }
       ]
     }
@@ -1819,78 +1819,131 @@
           "score": 70.5
         }
       ]
+    },
+    {
+      "week": 12,
+      "scores": [
+        {
+          "teamId": 4,
+          "score": 162.64
+        },
+        {
+          "teamId": 5,
+          "score": 147.94
+        },
+        {
+          "teamId": 2,
+          "score": 122.92
+        },
+        {
+          "teamId": 9,
+          "score": 120.76
+        },
+        {
+          "teamId": 1,
+          "score": 118.74
+        },
+        {
+          "teamId": 7,
+          "score": 117.62
+        },
+        {
+          "teamId": 6,
+          "score": 116.72
+        },
+        {
+          "teamId": 8,
+          "score": 113.6
+        },
+        {
+          "teamId": 11,
+          "score": 107.54
+        },
+        {
+          "teamId": 3,
+          "score": 96.86
+        },
+        {
+          "teamId": 12,
+          "score": 76.02
+        },
+        {
+          "teamId": 10,
+          "score": 71.92
+        }
+      ]
     }
   ],
   "scoreboard": {
-    "week": 12,
+    "week": 13,
     "matchups": [
       {
         "home": {
-          "teamId": 4,
-          "points": 0
-        },
-        "away": {
-          "teamId": 11,
-          "points": 0
-        },
-        "winner": "UNDECIDED",
-        "status": "upcoming"
-      },
-      {
-        "home": {
-          "teamId": 8,
-          "points": 0
-        },
-        "away": {
           "teamId": 1,
           "points": 0
         },
+        "away": {
+          "teamId": 4,
+          "points": 0
+        },
         "winner": "UNDECIDED",
         "status": "upcoming"
       },
       {
         "home": {
-          "teamId": 6,
-          "points": 0
-        },
-        "away": {
           "teamId": 9,
           "points": 0
         },
+        "away": {
+          "teamId": 8,
+          "points": 0
+        },
         "winner": "UNDECIDED",
         "status": "upcoming"
       },
       {
         "home": {
-          "teamId": 10,
-          "points": 0
-        },
-        "away": {
           "teamId": 3,
           "points": 0
         },
+        "away": {
+          "teamId": 6,
+          "points": 0
+        },
         "winner": "UNDECIDED",
         "status": "upcoming"
       },
       {
         "home": {
-          "teamId": 2,
-          "points": 0
-        },
-        "away": {
           "teamId": 7,
           "points": 0
         },
+        "away": {
+          "teamId": 10,
+          "points": 0
+        },
         "winner": "UNDECIDED",
         "status": "upcoming"
       },
       {
         "home": {
-          "teamId": 12,
+          "teamId": 5,
           "points": 0
         },
         "away": {
-          "teamId": 5,
+          "teamId": 2,
+          "points": 0
+        },
+        "winner": "UNDECIDED",
+        "status": "upcoming"
+      },
+      {
+        "home": {
+          "teamId": 11,
+          "points": 0
+        },
+        "away": {
+          "teamId": 12,
           "points": 0
         },
         "winner": "UNDECIDED",
@@ -1900,184 +1953,7 @@
     "skinsHighTeamId": null,
     "skinsLowTeamId": null
   },
-  "transactions": [
-    {
-      "date": "2026-11-30",
-      "week": 12,
-      "teamId": 2,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Brandon Aiyuk"
-    },
-    {
-      "date": "2026-11-27",
-      "week": 12,
-      "teamId": 9,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Josh Cameron"
-    },
-    {
-      "date": "2026-11-27",
-      "week": 12,
-      "teamId": 9,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Malik Washington"
-    },
-    {
-      "date": "2026-11-27",
-      "week": 12,
-      "teamId": 7,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Harrison Wallace III"
-    },
-    {
-      "date": "2026-11-27",
-      "week": 12,
-      "teamId": 7,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Michael Mayer"
-    },
-    {
-      "date": "2026-11-27",
-      "week": 12,
-      "teamId": 7,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Pat Bryant"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 9,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Mike Gesicki"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 9,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Emari Demercado"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 1,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Fernando Mendoza"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 1,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Ja'Kobi Lane"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 7,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Jack Bech"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 7,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Devin Singletary"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 7,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Devin Duvernay"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 2,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Brandon Aiyuk"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 2,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Audric Estime"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 6,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Samaje Perine"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 6,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Aaron Rodgers"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 10,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "J.J. McCarthy"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 10,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Cam Ward"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 9,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Dylan Sampson"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 9,
-      "withTeamId": null,
-      "action": "Dropped",
-      "player": "Dontayvion Wicks"
-    },
-    {
-      "date": "2026-11-25",
-      "week": 12,
-      "teamId": 1,
-      "withTeamId": null,
-      "action": "Added",
-      "player": "Devaughn Vele"
-    }
-  ],
+  "transactions": [],
   "tradeValues": {
     "source": "FantasyCalc — redraft, 12-team, PPR, 1QB",
     "ok": true,
@@ -2118,22 +1994,17 @@
     }
   ],
   "powerRankings": {
-    "week": 11,
-    "updatedAt": "2026-11-30T17:53:00.981Z",
+    "week": 12,
+    "updatedAt": "2026-12-01T08:12:53.916Z",
     "entries": [
       {
         "teamId": 8,
-        "prevRank": 2,
-        "note": ""
-      },
-      {
-        "teamId": 11,
         "prevRank": 1,
         "note": ""
       },
       {
-        "teamId": 6,
-        "prevRank": 3,
+        "teamId": 11,
+        "prevRank": 2,
         "note": ""
       },
       {
@@ -2142,38 +2013,43 @@
         "note": ""
       },
       {
+        "teamId": 6,
+        "prevRank": 3,
+        "note": ""
+      },
+      {
         "teamId": 1,
         "prevRank": 5,
         "note": ""
       },
       {
-        "teamId": 12,
+        "teamId": 4,
         "prevRank": 7,
         "note": ""
       },
       {
-        "teamId": 4,
-        "prevRank": 9,
+        "teamId": 2,
+        "prevRank": 8,
         "note": ""
       },
       {
-        "teamId": 2,
+        "teamId": 12,
         "prevRank": 6,
         "note": ""
       },
       {
         "teamId": 9,
-        "prevRank": 8,
-        "note": ""
-      },
-      {
-        "teamId": 7,
-        "prevRank": 10,
+        "prevRank": 9,
         "note": ""
       },
       {
         "teamId": 5,
         "prevRank": 11,
+        "note": ""
+      },
+      {
+        "teamId": 7,
+        "prevRank": 10,
         "note": ""
       },
       {
@@ -2183,6 +2059,6 @@
       }
     ]
   },
-  "updatedAt": "2026-11-30T17:53:00.981Z",
+  "updatedAt": "2026-12-01T08:12:53.916Z",
   "syncWarnings": []
 }
