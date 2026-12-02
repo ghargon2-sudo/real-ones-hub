@@ -44,7 +44,7 @@
           "id": 4374302,
           "name": "Amon-Ra St. Brown",
           "pos": "WR",
-          "value": 8317
+          "value": 8334
         },
         {
           "id": 4431452,
@@ -56,55 +56,55 @@
           "id": 4379399,
           "name": "James Cook III",
           "pos": "RB",
-          "value": 7972
+          "value": 7844
         },
         {
           "id": 4882093,
           "name": "Bhayshul Tuten",
           "pos": "RB",
-          "value": 3584
+          "value": 3816
         },
         {
           "id": 4431459,
           "name": "Tyler Warren",
           "pos": "TE",
-          "value": 1348
+          "value": 1213
         },
         {
           "id": 4427366,
           "name": "Breece Hall",
           "pos": "RB",
-          "value": 3008
+          "value": 2816
         },
         {
           "id": 4426502,
           "name": "Drake London",
           "pos": "WR",
-          "value": 4760
+          "value": 4602
         },
         {
           "id": 4360248,
           "name": "Kyle Pitts Sr.",
           "pos": "TE",
-          "value": 561
+          "value": 604
         },
         {
           "id": 4702555,
           "name": "Jonah Coleman",
           "pos": "RB",
-          "value": 5079
+          "value": 5294
         },
         {
           "id": 4710855,
           "name": "Konata Mumpfield",
           "pos": "WR",
-          "value": 366
+          "value": 354
         },
         {
           "id": 14880,
           "name": "Kirk Cousins",
           "pos": "QB",
-          "value": 692
+          "value": 555
         },
         {
           "id": 3122840,
@@ -116,19 +116,19 @@
           "id": 4362619,
           "name": "Chris Rodriguez Jr.",
           "pos": "RB",
-          "value": 974
+          "value": 1148
         },
         {
           "id": 4837248,
           "name": "Fernando Mendoza",
           "pos": "QB",
-          "value": 477
+          "value": 423
         },
         {
           "id": 4569559,
           "name": "Devaughn Vele",
           "pos": "WR",
-          "value": 268
+          "value": 325
         }
       ]
     },
@@ -147,13 +147,13 @@
           "id": 4685702,
           "name": "Quinshon Judkins",
           "pos": "RB",
-          "value": 1730
+          "value": 1942
         },
         {
           "id": 4372016,
           "name": "Jaylen Waddle",
           "pos": "WR",
-          "value": 1173
+          "value": 1220
         },
         {
           "id": 4569587,
@@ -165,61 +165,61 @@
           "id": 4429096,
           "name": "Blake Corum",
           "pos": "RB",
-          "value": 3196
+          "value": 3598
         },
         {
           "id": 4880281,
           "name": "Jordyn Tyson",
           "pos": "WR",
-          "value": 1333
+          "value": 1433
         },
         {
           "id": 4360310,
           "name": "Trevor Lawrence",
           "pos": "QB",
-          "value": 2797
+          "value": 2782
         },
         {
           "id": 4711533,
           "name": "Ollie Gordon II",
           "pos": "RB",
-          "value": 1819
+          "value": 1783
         },
         {
           "id": 4432665,
           "name": "Brock Bowers",
           "pos": "TE",
-          "value": 5392
+          "value": 5396
         },
         {
           "id": 4701936,
           "name": "Matthew Golden",
           "pos": "WR",
-          "value": 4864
+          "value": 4821
         },
         {
           "id": 4241416,
           "name": "Chuba Hubbard",
           "pos": "RB",
-          "value": 6446
+          "value": 6685
         },
         {
           "id": 4361050,
           "name": "Isaiah Likely",
           "pos": "TE",
-          "value": 3461
+          "value": 3351
         },
         {
           "id": 4360635,
           "name": "Chig Okonkwo",
           "pos": "TE",
-          "value": 518
+          "value": 569
         },
         {
           "id": 4883647,
           "name": "Elic Ayomanor",
           "pos": "WR",
-          "value": 84
+          "value": 96
         },
         {
           "id": 4429022,
@@ -244,85 +244,85 @@
           "id": 4262921,
           "name": "Justin Jefferson",
           "pos": "WR",
-          "value": 6509
+          "value": 6652
         },
         {
           "id": 4567048,
           "name": "Kenneth Walker III",
           "pos": "RB",
-          "value": 8158
+          "value": 8280
         },
         {
           "id": 4429615,
           "name": "Zay Flowers",
           "pos": "WR",
-          "value": 4141
+          "value": 4108
         },
         {
           "id": 4723086,
           "name": "Colston Loveland",
           "pos": "TE",
-          "value": 1865
+          "value": 1385
         },
         {
           "id": 4426388,
           "name": "Jameson Williams",
           "pos": "WR",
-          "value": 2380
+          "value": 2341
         },
         {
           "id": 4569987,
           "name": "Jaylen Warren",
           "pos": "RB",
-          "value": 3229
+          "value": 3226
         },
         {
           "id": 4431611,
           "name": "Caleb Williams",
           "pos": "QB",
-          "value": 2485
+          "value": 2444
         },
         {
           "id": 4688813,
           "name": "Josh Downs",
           "pos": "WR",
-          "value": 1313
-        },
-        {
-          "id": 2976212,
-          "name": "Stefon Diggs",
-          "pos": "WR",
-          "value": 1830
+          "value": 1020
         },
         {
           "id": 4568490,
           "name": "RJ Harvey",
           "pos": "RB",
-          "value": 358
+          "value": 305
         },
         {
           "id": 3116365,
           "name": "Mark Andrews",
           "pos": "TE",
-          "value": 363
+          "value": 351
         },
         {
           "id": 3139477,
           "name": "Patrick Mahomes",
           "pos": "QB",
-          "value": 2505
+          "value": 2551
         },
         {
           "id": 4832955,
           "name": "Emmett Johnson",
           "pos": "RB",
-          "value": 1962
+          "value": 1980
         },
         {
           "id": 4685512,
           "name": "Jadarian Price",
           "pos": "RB",
-          "value": 894
+          "value": 1091
+        },
+        {
+          "id": 4569618,
+          "name": "Garrett Wilson",
+          "pos": "WR",
+          "value": 3185
         }
       ]
     },
@@ -341,49 +341,49 @@
           "id": 3117251,
           "name": "Christian McCaffrey",
           "pos": "RB",
-          "value": 9168
+          "value": 8893
         },
         {
           "id": 4567750,
           "name": "Emeka Egbuka",
           "pos": "WR",
-          "value": 1160
+          "value": 1268
         },
         {
           "id": 4431299,
           "name": "Rome Odunze",
           "pos": "WR",
-          "value": 1703
+          "value": 1693
         },
         {
           "id": 4430027,
           "name": "Sam LaPorta",
           "pos": "TE",
-          "value": 1612
+          "value": 1901
         },
         {
           "id": 4569173,
           "name": "Rhamondre Stevenson",
           "pos": "RB",
-          "value": 2180
+          "value": 2370
         },
         {
           "id": 2577417,
           "name": "Dak Prescott",
           "pos": "QB",
-          "value": 2869
+          "value": 2885
         },
         {
           "id": 3916433,
           "name": "Jakobi Meyers",
           "pos": "WR",
-          "value": 943
+          "value": 935
         },
         {
           "id": 4683062,
           "name": "Xavier Worthy",
           "pos": "WR",
-          "value": 133
+          "value": 125
         },
         {
           "id": 4361432,
@@ -395,19 +395,19 @@
           "id": 3046439,
           "name": "Hunter Henry",
           "pos": "TE",
-          "value": 159
+          "value": 209
         },
         {
           "id": 4362628,
           "name": "Ja'Marr Chase",
           "pos": "WR",
-          "value": 8700
+          "value": 8445
         },
         {
           "id": 4239996,
           "name": "Travis Etienne Jr.",
           "pos": "RB",
-          "value": 1473
+          "value": 1550
         },
         {
           "id": 3917315,
@@ -444,85 +444,85 @@
           "id": 4430737,
           "name": "Kyren Williams",
           "pos": "RB",
-          "value": 3367
+          "value": 3647
         },
         {
           "id": 4432708,
           "name": "Marvin Harrison Jr.",
           "pos": "WR",
-          "value": 186
+          "value": 177
         },
         {
           "id": 3915511,
           "name": "Joe Burrow",
           "pos": "QB",
-          "value": 5117
+          "value": 4966
         },
         {
           "id": 4038815,
           "name": "Rico Dowdle",
           "pos": "RB",
-          "value": 541
+          "value": 593
         },
         {
           "id": 4697815,
           "name": "Rachaad White",
           "pos": "RB",
-          "value": 163
+          "value": 174
         },
         {
           "id": 4608686,
           "name": "Kyle Monangai",
           "pos": "RB",
-          "value": 1248
+          "value": 1213
         },
         {
           "id": 4871023,
           "name": "Carnell Tate",
           "pos": "WR",
-          "value": 2450
+          "value": 2188
         },
         {
           "id": 5083076,
           "name": "Harold Fannin Jr.",
           "pos": "TE",
-          "value": 1781
+          "value": 2141
         },
         {
           "id": 4241478,
           "name": "DeVonta Smith",
           "pos": "WR",
-          "value": 3601
+          "value": 3977
         },
         {
           "id": 3042519,
           "name": "Aaron Jones Sr.",
           "pos": "RB",
-          "value": 1271
+          "value": 1373
         },
         {
           "id": 4428718,
           "name": "Tre Tucker",
           "pos": "WR",
-          "value": 360
+          "value": 349
         },
         {
           "id": 2991662,
           "name": "Mack Hollins",
           "pos": "WR",
-          "value": 21
+          "value": 23
         },
         {
           "id": 4723820,
           "name": "Omar Cooper Jr.",
           "pos": "WR",
-          "value": 616
+          "value": 632
         },
         {
           "id": 2576925,
           "name": "Darren Waller",
           "pos": "TE",
-          "value": 269
+          "value": 223
         }
       ]
     },
@@ -538,94 +538,94 @@
       "pointsAgainst": 1229.32,
       "roster": [
         {
-          "id": 4241389,
-          "name": "CeeDee Lamb",
-          "pos": "WR",
-          "value": 8475
-        },
-        {
-          "id": 4361579,
-          "name": "Javonte Williams",
-          "pos": "RB",
-          "value": 5748
-        },
-        {
           "id": 16800,
           "name": "Davante Adams",
           "pos": "WR",
-          "value": 2589
-        },
-        {
-          "id": 4035538,
-          "name": "David Montgomery",
-          "pos": "RB",
-          "value": 1299
+          "value": 2857
         },
         {
           "id": 3121023,
           "name": "Dallas Goedert",
           "pos": "TE",
-          "value": 340
+          "value": 376
         },
         {
           "id": 12483,
           "name": "Matthew Stafford",
           "pos": "QB",
-          "value": 448
+          "value": 412
         },
         {
           "id": 4360569,
           "name": "Jordan Mason",
           "pos": "RB",
-          "value": 796
+          "value": 782
         },
         {
           "id": 4036133,
           "name": "T.J. Hockenson",
           "pos": "TE",
-          "value": 1775
+          "value": 1698
         },
         {
           "id": 4695883,
           "name": "Jalen Coker",
           "pos": "WR",
-          "value": 733
+          "value": 909
         },
         {
           "id": 4036378,
           "name": "Jordan Love",
           "pos": "QB",
-          "value": 1795
+          "value": 1732
         },
         {
           "id": 4361411,
           "name": "Pat Freiermuth",
           "pos": "TE",
-          "value": 200
+          "value": 306
         },
         {
           "id": 4575131,
           "name": "Jacory Croskey-Merritt",
           "pos": "RB",
-          "value": 1001
+          "value": 1149
         },
         {
           "id": 5083754,
           "name": "Ryan Flournoy",
           "pos": "WR",
-          "value": 318
+          "value": 327
         },
         {
           "id": 4239993,
           "name": "Tee Higgins",
           "pos": "WR",
-          "value": 5176
+          "value": 5408
         },
         {
           "id": 3116389,
           "name": "Samaje Perine",
           "pos": "RB",
-          "value": 448
+          "value": 616
+        },
+        {
+          "id": 4595348,
+          "name": "Malik Nabers",
+          "pos": "WR",
+          "value": 5690
+        },
+        {
+          "id": 3916148,
+          "name": "Tony Pollard",
+          "pos": "RB",
+          "value": 3495
+        },
+        {
+          "id": 4242335,
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "value": 5379
         }
       ]
     },
@@ -644,49 +644,31 @@
           "id": 4432710,
           "name": "TreVeyon Henderson",
           "pos": "RB",
-          "value": 62
+          "value": 79
         },
         {
           "id": 3046779,
           "name": "Jared Goff",
           "pos": "QB",
-          "value": 1544
+          "value": 1552
         },
         {
           "id": 3126486,
           "name": "Deebo Samuel Sr.",
           "pos": "WR",
-          "value": 923
+          "value": 1090
         },
         {
           "id": 15847,
           "name": "Travis Kelce",
           "pos": "TE",
-          "value": 2295
+          "value": 2407
         },
         {
           "id": 4685472,
           "name": "Tetairoa McMillan",
           "pos": "WR",
-          "value": 3553
-        },
-        {
-          "id": 4242335,
-          "name": "Jonathan Taylor",
-          "pos": "RB",
-          "value": 5253
-        },
-        {
-          "id": 3916148,
-          "name": "Tony Pollard",
-          "pos": "RB",
-          "value": 3472
-        },
-        {
-          "id": 4595348,
-          "name": "Malik Nabers",
-          "pos": "WR",
-          "value": 5573
+          "value": 3154
         },
         {
           "id": 4431487,
@@ -710,13 +692,31 @@
           "id": 4603186,
           "name": "Jack Bech",
           "pos": "WR",
-          "value": 78
+          "value": 79
         },
         {
           "id": 4699354,
           "name": "Harrison Wallace III",
           "pos": "WR",
           "value": null
+        },
+        {
+          "id": 4035538,
+          "name": "David Montgomery",
+          "pos": "RB",
+          "value": 1296
+        },
+        {
+          "id": 4241389,
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "value": 8872
+        },
+        {
+          "id": 4361579,
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "value": 5672
         }
       ]
     },
@@ -735,67 +735,67 @@
           "id": 4430878,
           "name": "Jaxon Smith-Njigba",
           "pos": "WR",
-          "value": 10241
+          "value": 10265
         },
         {
           "id": 3043078,
           "name": "Derrick Henry",
           "pos": "RB",
-          "value": 4252
+          "value": 3915
         },
         {
           "id": 4047646,
           "name": "A.J. Brown",
           "pos": "WR",
-          "value": 897
+          "value": 950
         },
         {
           "id": 4596448,
           "name": "Bucky Irving",
           "pos": "RB",
-          "value": 7086
+          "value": 6875
         },
         {
           "id": 4426348,
           "name": "Jayden Daniels",
           "pos": "QB",
-          "value": 1786
+          "value": 1591
         },
         {
           "id": 4429205,
           "name": "Jordan Addison",
           "pos": "WR",
-          "value": 307
+          "value": 368
         },
         {
           "id": 4426385,
           "name": "Zach Charbonnet",
           "pos": "RB",
-          "value": 1770
+          "value": 1783
         },
         {
           "id": 4385690,
           "name": "Dalton Kincaid",
           "pos": "TE",
-          "value": 769
+          "value": 813
         },
         {
           "id": 5081432,
           "name": "Antonio Williams",
           "pos": "WR",
-          "value": 832
+          "value": 814
         },
         {
           "id": 4685382,
           "name": "Omarion Hampton",
           "pos": "RB",
-          "value": 2763
+          "value": 2848
         },
         {
           "id": 4572680,
           "name": "Tucker Kraft",
           "pos": "TE",
-          "value": 1198
+          "value": 1328
         },
         {
           "id": 4426515,
@@ -807,13 +807,13 @@
           "id": 4870795,
           "name": "Makai Lemon",
           "pos": "WR",
-          "value": 603
+          "value": 761
         },
         {
           "id": 4686422,
           "name": "Xavier Hutchinson",
           "pos": "WR",
-          "value": 154
+          "value": 162
         },
         {
           "id": 3930086,
@@ -838,37 +838,37 @@
           "id": 4430807,
           "name": "Bijan Robinson",
           "pos": "RB",
-          "value": 9388
+          "value": 9471
         },
         {
           "id": 4258173,
           "name": "Nico Collins",
           "pos": "WR",
-          "value": 5087
+          "value": 5544
         },
         {
           "id": 4361370,
           "name": "Chris Olave",
           "pos": "WR",
-          "value": 5387
+          "value": 5088
         },
         {
           "id": 4259545,
           "name": "D'Andre Swift",
           "pos": "RB",
-          "value": 5305
+          "value": 5143
         },
         {
           "id": 3916387,
           "name": "Lamar Jackson",
           "pos": "QB",
-          "value": 306
+          "value": 242
         },
         {
           "id": 4432620,
           "name": "Parker Washington",
           "pos": "WR",
-          "value": 4273
+          "value": 4154
         },
         {
           "id": 4429059,
@@ -880,49 +880,49 @@
           "id": 4360689,
           "name": "Tyler Shough",
           "pos": "QB",
-          "value": 443
+          "value": null
         },
         {
           "id": 4430539,
           "name": "Brenton Strange",
           "pos": "TE",
-          "value": 564
+          "value": 599
         },
         {
           "id": 4869645,
           "name": "Caleb Douglas",
           "pos": "WR",
-          "value": 527
+          "value": 511
         },
         {
           "id": 4597500,
           "name": "Adonai Mitchell",
           "pos": "WR",
-          "value": 427
+          "value": 438
         },
         {
           "id": 4426338,
           "name": "Bo Nix",
           "pos": "QB",
-          "value": 825
+          "value": 793
         },
         {
           "id": 5081397,
           "name": "Dylan Sampson",
           "pos": "RB",
-          "value": 254
+          "value": 296
         },
         {
           "id": 3116164,
           "name": "Mike Gesicki",
           "pos": "TE",
-          "value": 460
+          "value": 519
         },
         {
           "id": 4879194,
           "name": "Josh Cameron",
           "pos": "WR",
-          "value": 350
+          "value": 382
         }
       ]
     },
@@ -941,91 +941,85 @@
           "id": 4047365,
           "name": "Josh Jacobs",
           "pos": "RB",
-          "value": 3343
+          "value": 3433
         },
         {
           "id": 4696981,
           "name": "Cam Skattebo",
           "pos": "RB",
-          "value": 2715
+          "value": 2578
         },
         {
           "id": 3915416,
           "name": "DJ Moore",
           "pos": "WR",
-          "value": 2535
+          "value": 2254
         },
         {
           "id": 4371733,
           "name": "Kenny Gainwell",
           "pos": "RB",
-          "value": 624
+          "value": 670
         },
         {
           "id": 4870653,
           "name": "KC Concepcion",
           "pos": "WR",
-          "value": 1247
-        },
-        {
-          "id": 3929645,
-          "name": "Juwan Johnson",
-          "pos": "TE",
-          "value": 113
+          "value": 1270
         },
         {
           "id": 4612826,
           "name": "Ladd McConkey",
           "pos": "WR",
-          "value": 1177
-        },
-        {
-          "id": 4870808,
-          "name": "Jeremiyah Love",
-          "pos": "RB",
-          "value": 2327
+          "value": 1236
         },
         {
           "id": 4685247,
           "name": "Braelon Allen",
           "pos": "RB",
-          "value": 682
+          "value": 749
         },
         {
           "id": 4685261,
           "name": "Germie Bernard",
           "pos": "WR",
-          "value": 419
+          "value": 452
         },
         {
           "id": 15818,
           "name": "Keenan Allen",
           "pos": "WR",
-          "value": 362
-        },
-        {
-          "id": 4569618,
-          "name": "Garrett Wilson",
-          "pos": "WR",
-          "value": 2881
+          "value": 407
         },
         {
           "id": 4038441,
           "name": "Justice Hill",
           "pos": "RB",
-          "value": 547
+          "value": 550
         },
         {
           "id": 3117256,
           "name": "Dalton Schultz",
           "pos": "TE",
-          "value": 44
+          "value": 76
         },
         {
           "id": 4433970,
           "name": "J.J. McCarthy",
           "pos": "QB",
-          "value": 234
+          "value": 216
+        },
+        {
+          "id": 2976212,
+          "name": "Stefon Diggs",
+          "pos": "WR",
+          "value": 1906
+        },
+        {
+          "id": 4432577,
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "value": 1871
         }
       ]
     },
@@ -1044,79 +1038,73 @@
           "id": 4362238,
           "name": "Chase Brown",
           "pos": "RB",
-          "value": 3058
+          "value": 2903
         },
         {
           "id": 3918298,
           "name": "Josh Allen",
           "pos": "QB",
-          "value": 5476
+          "value": 5408
         },
         {
           "id": 4685278,
           "name": "Luther Burden III",
           "pos": "WR",
-          "value": 3485
+          "value": 3547
         },
         {
           "id": 4047650,
           "name": "DK Metcalf",
           "pos": "WR",
-          "value": 681
+          "value": 853
         },
         {
           "id": 4248528,
           "name": "Christian Watson",
           "pos": "WR",
-          "value": 5510
+          "value": 5108
         },
         {
           "id": 3040151,
           "name": "George Kittle",
           "pos": "TE",
-          "value": 3891
+          "value": 4015
         },
         {
           "id": 3116165,
           "name": "Chris Godwin Jr.",
           "pos": "WR",
-          "value": 98
+          "value": 109
         },
         {
           "id": 4366031,
           "name": "Tank Dell",
           "pos": "WR",
-          "value": 380
+          "value": 400
         },
         {
           "id": 4832800,
           "name": "Denzel Boston",
           "pos": "WR",
-          "value": 922
+          "value": 927
         },
         {
           "id": 4373626,
           "name": "Tyler Allgeier",
           "pos": "RB",
-          "value": 496
+          "value": 652
         },
         {
           "id": 4429795,
           "name": "Jahmyr Gibbs",
           "pos": "RB",
-          "value": 10799
+          "value": 10831
         },
         {
           "id": 4428331,
           "name": "Rashee Rice",
           "pos": "WR",
-          "value": 2057
-        },
-        {
-          "id": 4432577,
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "value": 1906
+          "value": 2312
         },
         {
           "id": 4360516,
@@ -1128,7 +1116,13 @@
           "id": 4686658,
           "name": "Mike Washington Jr.",
           "pos": "RB",
-          "value": 149
+          "value": 145
+        },
+        {
+          "id": 4870808,
+          "name": "Jeremiyah Love",
+          "pos": "RB",
+          "value": 2216
         }
       ]
     },
@@ -1147,31 +1141,31 @@
           "id": 3052587,
           "name": "Baker Mayfield",
           "pos": "QB",
-          "value": 217
+          "value": 196
         },
         {
           "id": 3054850,
           "name": "Alvin Kamara",
           "pos": "RB",
-          "value": 312
+          "value": 229
         },
         {
           "id": 4361307,
           "name": "Trey McBride",
           "pos": "TE",
-          "value": 5632
+          "value": 5313
         },
         {
           "id": 16737,
           "name": "Mike Evans",
           "pos": "WR",
-          "value": 2893
+          "value": 2988
         },
         {
           "id": 4361741,
           "name": "Brock Purdy",
           "pos": "QB",
-          "value": 3216
+          "value": 3248
         },
         {
           "id": 4570037,
@@ -1183,55 +1177,55 @@
           "id": 4241985,
           "name": "J.K. Dobbins",
           "pos": "RB",
-          "value": 23
+          "value": 68
         },
         {
           "id": 4426354,
           "name": "George Pickens",
           "pos": "WR",
-          "value": 4377
+          "value": 4560
         },
         {
           "id": 3929630,
           "name": "Saquon Barkley",
           "pos": "RB",
-          "value": 2793
+          "value": 2507
         },
         {
           "id": 4427095,
           "name": "DeMario Douglas",
           "pos": "WR",
-          "value": 97
+          "value": 125
         },
         {
           "id": 4431431,
           "name": "Corey Kiner",
           "pos": "RB",
-          "value": 65
+          "value": 58
         },
         {
           "id": 3068267,
           "name": "Austin Ekeler",
           "pos": "RB",
-          "value": 4
+          "value": 9
         },
         {
           "id": 3128429,
           "name": "Courtland Sutton",
           "pos": "WR",
-          "value": 121
+          "value": 128
         },
         {
           "id": 4373678,
           "name": "Khalil Shakir",
           "pos": "WR",
-          "value": 508
+          "value": 587
         },
         {
           "id": 4890973,
           "name": "Ashton Jeanty",
           "pos": "RB",
-          "value": 4702
+          "value": 4559
         }
       ]
     }
@@ -1953,11 +1947,44 @@
     "skinsHighTeamId": null,
     "skinsLowTeamId": null
   },
-  "transactions": [],
+  "transactions": [
+    {
+      "date": "2026-12-01",
+      "week": 13,
+      "teamId": 8,
+      "withTeamId": null,
+      "action": "Dropped",
+      "player": "Dawson Knox"
+    },
+    {
+      "date": "2026-12-01",
+      "week": 13,
+      "teamId": 3,
+      "withTeamId": null,
+      "action": "Dropped",
+      "player": "RJ Harvey"
+    },
+    {
+      "date": "2026-12-01",
+      "week": 13,
+      "teamId": 3,
+      "withTeamId": null,
+      "action": "Dropped",
+      "player": "Mark Andrews"
+    },
+    {
+      "date": "2026-12-01",
+      "week": 13,
+      "teamId": 3,
+      "withTeamId": null,
+      "action": "Dropped",
+      "player": "Jadarian Price"
+    }
+  ],
   "tradeValues": {
     "source": "FantasyCalc — redraft, 12-team, PPR, 1QB",
     "ok": true,
-    "count": 194
+    "count": 192
   },
   "paid": {
     "1": true,
@@ -1995,7 +2022,7 @@
   ],
   "powerRankings": {
     "week": 12,
-    "updatedAt": "2026-12-01T08:12:53.916Z",
+    "updatedAt": "2026-12-02T06:23:26.601Z",
     "entries": [
       {
         "teamId": 8,
@@ -2059,6 +2086,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-01T08:12:53.916Z",
+  "updatedAt": "2026-12-02T06:23:26.601Z",
   "syncWarnings": []
 }
